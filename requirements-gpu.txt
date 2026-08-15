@@ -1,0 +1,5 @@
+vllm>=0.8.5
+transformers>=4.51
+sympy
+huggingface_hub
+hf_transfer
